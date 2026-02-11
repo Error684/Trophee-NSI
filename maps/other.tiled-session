@@ -1,0 +1,54 @@
+{
+    "Map/SizeTest": {
+        "height": 4300,
+        "width": 2
+    },
+    "activeFile": "map.tmx",
+    "expandedProjectPaths": [
+        "."
+    ],
+    "fileStates": {
+        "": {
+            "scaleInDock": 1
+        },
+        "FD_Minerals_Stones.tsx": {
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "map.tmx": {
+            "scale": 2,
+            "selectedLayer": 0,
+            "viewCenter": {
+                "x": 260.5,
+                "y": 262
+            }
+        },
+        "map.tmx#Beginning Fields": {
+            "scaleInDock": 0.33
+        },
+        "map.tmx#FD_Minerals_Stones": {
+            "scaleInDock": 0.75
+        }
+    },
+    "last.exportedFilePath": "C:/Users/Greg/Desktop/Code/Trophée NSI/maps",
+    "last.imagePath": "C:/Users/Greg/Desktop/Code/Trophée NSI/maps/tilemaps",
+    "map.height": 64,
+    "map.lastUsedExportFilter": "Fichiers de carte JSON (*.tmj *.json)",
+    "map.lastUsedFormat": "tmx",
+    "map.tileHeight": 16,
+    "map.tileWidth": 16,
+    "map.width": 64,
+    "openFiles": [
+        "map.tmx"
+    ],
+    "project": "other.tiled-project",
+    "recentFiles": [
+        "map.tmx",
+        "FD_Minerals_Stones.tsx"
+    ],
+    "tileset.embedInMap": true,
+    "tileset.tileSize": {
+        "height": 16,
+        "width": 16
+    }
+}
